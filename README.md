@@ -1,5 +1,7 @@
 # Google Drive Sync for Xteink
 
+[Google Drive Sync on the international XTApp Store](https://inkapp.xteink.com/1400-google-drive-sync)
+
 Browse a Google Drive folder on your Xteink, download supported files, and open local copies in the reader. The XTApp uses **read-only** Google Drive access.
 
 - **Files** shows the cached Google Drive folder and marks the files saved on the device. Browse the list and read downloaded files offline.
@@ -22,6 +24,8 @@ You'll need an Xteink running **Licorice firmware** with XTApp API 2.41, a Wi-Fi
 6. Copy the **Client ID** and **Client Secret** from the creation dialog. Save the secret privately before closing the dialog. Google only displays it when you create the client. **_DO NOT SHARE THESE WITH ANYONE_**
 
 ## 2. Install the app to display the QR code
+
+[Google Drive Sync on the international XTApp Store](https://inkapp.xteink.com/1400-google-drive-sync)
 
 1. Open the **Google Drive Sync** project in XTApp Studio. Existing projects may still be listed as **云盘同步**. Connect the Xteink to Wi-Fi. [XTApp Studio](https://inkapp.xteink.cn/studio)
 2. Choose **Install to Device** (安装到设备). In **Pre-install Configuration** (安装前配置), enter the following values.
