@@ -1,0 +1,181 @@
+# App
+app.name	云盘同步
+
+# Authorization screen
+auth.code_entry	在XTApp工具箱商店填入授权码，然后重新安装应用。
+auth.connecting	正在连接 Google Drive…
+auth.qr_authorize	扫码授权，复制 Step 2 的授权码。
+auth.qr_credentials	扫码后填入 OAuth 凭据，再授权。
+auth.qr_failed	无法生成二维码，请检查 Studio 配置。
+auth.qr_private	二维码含 Client Secret，请勿分享。
+auth.retry	重试连接
+auth.title	连接 Google Drive
+
+# Common
+common.back	返回
+common.cancel	取消
+common.confirm	确认
+common.file	文件
+common.folder	文件夹
+common.ok	确定
+
+# Keep button labels short. Name placeholders are user filenames. {limit} is the local cap.
+confirm.capacity.one	本地最多同步 {limit} 个文件。删除最早同步的本地文件后继续？\n{name}
+confirm.capacity.other	本地最多同步 {limit} 个文件。删除最早同步的 {n} 个本地文件后继续？\n{name}
+confirm.capacity_title	本地文件已达上限
+confirm.delete	删除本地文件
+confirm.delete_body	{name}\nGoogle Drive 中的文件将保留。
+confirm.delete_title	删除本地文件？
+confirm.download_file	下载
+confirm.download_title	是否下载此文件？
+confirm.evict	删除并继续
+confirm.file_menu	文件操作
+confirm.rename_body	原名 {old_name}\n新名 {new_name}\n云端内容有更新时也会一并替换。
+confirm.rename_title	同步云端改名？
+confirm.replace_body	{name}\n将用云端版本替换本地副本。
+confirm.replace_title	同步云端更新？
+confirm.sync_body	下载缺少的文件，并同步现有文件的云端改名和内容更新。
+confirm.update_file	同步文件
+confirm.sync_title	同步全部文件？
+confirm.start_sync	开始同步
+
+# Errors shown on the authorization and result screens. {limit} is a count, {status} is an HTTP code.
+error.ambiguous_directory	发现同名文件夹，无法确认同步位置。
+error.file_changed	设备文件在操作过程中发生变化。
+error.generic	操作未完成，请重试。
+error.http_403	Google Drive 拒绝读取，请检查只读权限和文件访问权限。
+error.http_404	Google Drive 中找不到该项目。
+error.http_429	请求过于频繁，请稍后重试。
+error.http_status	Google 返回 HTTP {status}。
+error.invalid_location	无法使用该目录。
+error.invalid_manifest	同步清单无法读取。
+error.invalid_oauth_response	Google 没有返回可用的令牌。
+error.invalid_response	Google Drive 返回了无法处理的数据。
+error.io_error	网络或存储卡读写失败。
+error.limit_exceeded	文件、存储空间或清单超出设备限制。
+error.local_capacity	本地最多同步 {limit} 个文件。
+error.missing_config	请配置 Client ID 和 Drive 目录，例如 /Books。
+error.missing_directory	找不到配置中的 Drive 目录。
+error.no_network	请连接 Wi-Fi 后重试。
+error.not_folder	配置位置无法作为 Drive 目录读取。
+error.oauth_client	请检查 Studio 的 Client ID 和 Secret 是否来自同一 Web 客户端。
+error.oauth_code_invalid	授权码已失效或已使用，请扫码获取新码。
+error.oauth_legacy	已连接，但无法清理旧授权记录。
+error.oauth_no_refresh	Google 未返回刷新令牌，请重新扫码授权。
+error.oauth_pkce	这个授权码需要原来的 PKCE 验证器，请使用设备二维码重新授权。
+error.oauth_redirect	Google 拒绝了回调地址，请核对客户端的 Playground 回调。
+error.oauth_save_unavailable	无法写入私有存储，请检查设备后重试。
+error.oauth_secret	请在 Studio 填写该 Web 客户端的 CLIENT_SECRET。
+error.oauth_storage	已连接，但无法保存更新后的令牌。
+error.reauthorize	Google 授权已失效，请重新授权。
+error.recovery_conflict	本地文件已被修改，恢复副本仍保留。
+error.recovery_needed	上次写入未完成，恢复副本仍保留。
+error.timeout	连接超时，请重试。
+error.too_many_files	文件夹的直属项目超过 {limit} 项。
+error.unsupported_format	设备没有可打开该格式的阅读器。
+error.unsupported_location	固件未提供公共目录访问。
+error.busy	另一项本地操作正在进行。
+error.download_size	下载大小与云端记录不符。原文件已保留。
+
+# File list. Dates are formatted by system preference. {modified} is UTC, {downloaded} is local.
+files.dates	下载 {downloaded} · 云端 {modified} UTC
+files.dates_unknown	下载 {downloaded} · 云端未知
+files.empty	暂无项目
+files.modified	云端 {modified} UTC
+files.modified_unknown	云端时间未知
+files.folder_notice	应用只同步所设云盘目录中的文件，不同步子文件夹。
+files.my_drive	我的云端硬盘
+files.name_conflict	存在其他同名本地文件，请先移开。
+files.settings_tab	设置
+files.unavailable_notice	此文件无法下载。
+files.tab	文件
+files.no_catalog	尚未保存云端文件清单。
+
+# The full device folder path replaces {path}.
+picker.choose	选择此文件夹
+picker.current	SD 卡：{path}
+picker.default	使用默认位置
+picker.parent	上一级
+picker.save_to	保存到 {path}
+picker.title	选择 SD 卡文件夹
+
+
+# In summaries, {n} is the number of files or folders in that category.
+result.cancelled	同步已停止
+result.conflicts.one	保留 {n} 个冲突的本地文件
+result.conflicts.other	保留 {n} 个冲突的本地文件
+result.deleted	已删除本地文件。
+result.downloaded	下载完成
+result.failed	操作未完成
+result.missing.one	缺少 {n} 个文件
+result.missing.other	缺少 {n} 个文件
+result.rename_done	改名完成
+result.renamed.one	已改名 {n} 个文件
+result.renamed.other	已改名 {n} 个文件
+result.synced	同步完成
+result.unchanged.one	{n} 个文件已是最新版本
+result.unchanged.other	{n} 个文件已是最新版本
+result.unsupported.one	已跳过 {n} 个文件
+result.unsupported.other	已跳过 {n} 个文件
+result.updated.one	新增或更新 {n} 个文件
+result.updated.other	新增或更新 {n} 个文件
+result.conflict_summary	同步结束，存在冲突
+result.present.one	本地有 {n} 个文件
+result.present.other	本地有 {n} 个文件
+result.progress	已完成 {done} / {total} 个文件。
+result.catalog_loaded	已更新云端清单
+result.connected	已连接
+
+# Settings
+settings.location	下载位置
+settings.location_saved	已保存下载位置。
+settings.sync_all	同步全部文件
+settings.title	同步设置
+settings.reauth	重新授权
+settings.review_capacity	查看存储空间
+settings.sync	同步
+
+# Keep file status labels short. They share a row with the filename.
+status.changed	已下载·云端更新
+status.conflict	本地同名冲突
+status.current	已下载
+status.missing	未下载
+status.unavailable	不可下载
+
+# 文件筛选和可见操作
+files.filter_all	全部
+files.filter_missing	未下载
+files.filter_saved	已下载
+files.empty_filter	此视图没有文件。
+files.actions_choose	选择要操作的已下载文件
+files.too_large	此文件超过设备 8 MiB 的下载上限。
+
+# 按键和触摸提示
+hint.files.keys	↑↓ 选择 · OK 打开或下载 · 返回键退出
+hint.files.touch	点按打开或下载 · 长按显示文件操作
+hint.file_actions.keys	↑↓ 选择 · OK 文件操作 · 返回键返回
+hint.file_actions.touch	点按已下载的文件以显示操作
+hint.settings.keys	↑↓ 选择 · OK 确认 · 返回键回到文件页
+hint.settings.touch	点按要更改的设置
+hint.picker.keys	↑↓ 选择 · OK 确认 · 返回键回到上级
+hint.picker.touch	点按打开文件夹，再选择下载位置
+hint.auth.keys	↑↓ 选择 · OK 确认 · 返回键返回
+hint.auth.touch	点按操作按钮继续或返回
+
+# 错误恢复和设置
+common.close	关闭
+common.retry	重试
+common.never	尚未检查
+common.go_settings	去设置
+error.oauth_code_required	还没有授权码。请在 XTApp Studio 填写授权码后重新安装应用。
+error.invalid_drive_path	请在 XTApp Studio 填写以 / 开头的云端目录（如 /Books），然后重新安装应用。
+settings.last_check	上次检查云盘：{date}
+settings.used_files	本地已用：{count}/{limit} 个文件
+settings.disconnect	断开授权
+settings.clear_cache	清空缓存
+confirm.disconnect_title	断开 Google Drive 授权？
+confirm.disconnect_body	此操作会移除本机保存的授权。已下载的文件会保留。
+confirm.clear_cache_title	清空本地缓存？
+confirm.clear_cache_body	此操作会清空已保存的云端清单和临时阅读副本。已下载的文件会保留。
+result.disconnected	已断开 Google Drive 授权
+result.cache_cleared	已清空本地缓存

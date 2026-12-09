@@ -1,0 +1,29 @@
+{
+  "app_id": "google-drive",
+  "display_name": "Google Drive Sync",
+  "display_names": {
+    "en": "Google Drive Sync",
+    "zh": "云盘同步"
+  },
+  "version": "0.2.11",
+  "api": "2.41",
+  "entry": "index.lua",
+  "description": "Browse and sync Google Drive files with read-only access. Keep up to 300 synced files on your device.",
+  "requires": [
+    "ui"
+  ],
+  "permissions": [
+    "net",
+    "folders"
+  ],
+  "display": {
+    "orientation": "portrait"
+  },
+  "preload_assets": [
+    "drive_logo",
+    "app_icon_s",
+    "app_icon_l"
+  ],
+  "app_icon_s": "app_icon_s",
+  "app_icon_l": "app_icon_l"
+}

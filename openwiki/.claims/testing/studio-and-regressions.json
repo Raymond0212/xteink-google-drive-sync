@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:c0245605eb582a099e5a5a9a41684f2831e344852a460c0044cbb3805b2e83b6",
+  "claims": [
+    {
+      "id": "claim_634cf84bcd974a52b0ece1b9a74d2007",
+      "statement": "Local validation uses Lua syntax checks, the checked-in regression harness, manifest JSON validation, and translation key parity for copy changes.",
+      "evidence": [
+        {
+          "resource": "repo://.tests/request_deadlines.lua#L1-L12",
+          "version": "repo-lines-v1:sha256:71fa097f7f5fa4f4aefdd6c1bcc83b7cba4467f355b940f9143e567b347f6238:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBjYzExMjc2YTU2ZjYwYzMyODYzMjM0N2JkYjMyNzlhMjc5OWY0OGI5YWJmNmIxOGU5MDcwMWEyZWVlOTNiMzIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQwMDlhNzIxNjg4Nzk2ZmYxNDI2OTViNGRmMjQxYzc0ZWFiMTE0YWJiYzIwYWUwYzJlNmRkYmY5OGNlZjFjNTkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjVlZWI3NGU2MjdjNDJmZGE1ZWFiZDg0YmYwOTJiYzI0Y2I0ODdmOWQ5OGU4MGZhZTQ5ZmQxZjAwNDU1YTM4YjYifQ"
+        },
+        {
+          "resource": "repo://AGENTS.md#L23-L26",
+          "version": "repo-lines-v1:sha256:56f64d6e2aa75b4f7926b7cfe74e2e0fdbcfddb078445a2838d487b9f04fc52d:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTVlODZmNjg3ZWExZWEwNGJhOTZjYzg3OWYyZmY5MjkyODA0NTg1ZWZhNTg2ZTc2MDc4NjA3ODg1ZWM5MzAyOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDQwZTJlNjI1Y2FmZjFhNGQ1NWEzYWM2OGI5MGQ2Y2RkY2UwNjFkNDUxMmUzYWI3NmVmNzkyNTc4YWM4MTNlYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNTE2MDgyNzU3YzhkZjAyODRkNjRmMzJjNDAxZDMwODlmMmEzZDg3MjkxMzlkMzJiMTNhOTM4ZDllMjA4ZjRjNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDljMWFkZWMwZDAxMDQzYjNhOGY2N2E1Mzc3NTBmZDExNTZhZThhMTVhNjVlZjZmZDBmN2Q3OTQ4MWViZDZiOSJ9"
+        },
+        {
+          "resource": "repo://lib/tr.lua#L1-L16",
+          "version": "repo-lines-v1:sha256:95cac0223dfd2a72e8065f244da76488bede59bb4bc742ed2ee6e9b68150176e:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjkxMTk3NThiNzM0M2JhYTNjYzM3ZGViNWY0YWM5YzMzMmIzYmI3OWUwOTk3MTFlYjZjMTE2ZGViZTNlYmM5MzYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4MzMyZmU2NjdiYzUxYWM0YTUxYmEwZWZlNzM0NDQxYzkwZGVmNTVjNjBhMjZkN2RiMjc1ZWNiYmNmNDJmMTUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoyLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjRkNGViMjFkYmRhM2M2ZjQ2OWFlOGUyZDFlM2VmZDkwNGM0NDRlZmZmOGY3NjgxOWJiZmExYmEzZmNmNjM5ZGUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_9d90a76c350e41dca034833b528f952b",
+      "statement": "The contributor workflow requires Studio confirmation with the app root, device-specific input tools, and runtime/layout inspection.",
+      "evidence": [
+        {
+          "resource": "repo://AGENTS.md#L15-L30",
+          "version": "repo-lines-v1:sha256:cba08bca8c8edded74f4b14a8743da9307edaaa81955bd43e50a4a2948431af4:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjMzZDVkM2E0MWM2YzljOTFlZGE0ZGU0YTE0MWVmNTdjMjFjMTQ1OGFjN2FjMDllM2ZjNTE5MDUxMzAyNjRiYzYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRiNDg5ZDZlNDg0ODg1ZWMwYjJmY2NlMmE1NTA4MDgxZmFlNmU2NjAwY2ZiMzRhMWZmZWFmMzM5MGU4YjZkNGEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjUzY2M5YjMwNmU5ODAxYTg0NmMzOWQ2OWExOTE4MjEzNzA0OTg1YzJmZjA2NGEzYjllMGE4ZjhiMTJhNTY1M2EiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImViMWJjNWJjNGEyMzdmNTc4ZTZhZjRhNDE1ZDA2NDdmOTkxMGIwM2IzNjRlMWUyN2MxZjFkYmFhNzQzZDAzYmEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_2e6f3d1021654deaa22c38b3ac201e37",
+      "statement": "The auth retry view measures wrapped instructions and reserves the remaining available height for the QR image.",
+      "evidence": [
+        {
+          "resource": "repo://lang/en.tsv#L5-L12",
+          "version": "repo-lines-v1:sha256:6f1337294989863534cd5f241505a541ad43a00b5f13d06d0de7e7c9eab59e9f:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNzE1Y2JlMzJmZWQ1ZTMwOTBlMzU3ZTcyNTk2NGQ3NjZjMjQ4NGFlNjZlOTdmOTFiZmJlYTAzMTUyYzEzZWE5ZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOWRmNjAzYjNjNzlkZTA1MmE2YmUzY2JmNmRiOTQ5ZmRmMDgxMzMzMzczMmIyYjg2Yzg2YmY0NmEwMDRmODE3NyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMGI1NjZhNmU3MGEyZTViMWU1OTllMjc2Yzg4OTU0MGQzZjcyMmU5YzU2OTBlZDJlYjYzNGQ1MTZkZjhkNjI0ZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZGE5N2UxYmJhODJjZDI4Y2ExYTdhZTFhMGEwYjg4NjdlMjUzZmZhMmEzNTViYTdmMTlhYzkzMTNkMjU5NjQ5OSJ9"
+        },
+        {
+          "resource": "repo://lang/zh.tsv#L5-L12",
+          "version": "repo-lines-v1:sha256:dbb855ad70831d2681fc4006512f05399527f8343e3c0ea609279c5e0f762f5d:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZGY0OTRhYmI3MTczYTg0YTc0YTUyMDFkOWM2ODI4ZjdhOWQ2ZWM1MDNjZmQyMGVmYjhkZjFjZTJmOWRlNjg2ZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDc5Mzk2OWI4NGExNDMyMmNjNjFjZDU0ZTZmYjVlOTU2YmQ0NTJlYzNkOGZlYjUyM2IxMmE5MzFlYTVlN2I2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzVhMjI1NzQ3MGMyNjJiOThlNmM0OTc2OGM2OThlYWFjYzRiNTNkMDRkMzU3Mjk2MThkZWUwOWM4MTA3MDZiZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOTkwNmI5ZWYwMWU1MTI1MGYyMzM0ZDU4NmY1YWRjM2NkOTQ0MzA3ZTUwOWNlMTNiNjE2ZDFjMTdkMGRkMzQ3OCJ9"
+        },
+        {
+          "resource": "repo://lib/auth_view.lua#L26-L50",
+          "version": "repo-lines-v1:sha256:71b873dc660e4995e51ef5b767dabb0526b09e3f795784d41c4ea004370c9d4a:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM0NDQ3YTg2YTVkM2MzOTMzN2M4NmM3MWQyZDkwZjk3Y2MyZTFhYjhjZjI5YjA2ZTZiZDY4MjA4YjU0ZDZhM2MiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM0NjAyN2M1MmE3MmI0YTQ4YmY5MDg1NWMwM2FhMGZlNzcyNmVlN2E1OTViNGYxMDljNzg4ZTVkOTc2OWI5NzIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJlZmI3NWMwNDVhY2Y0MDFkZTRjMzcwNWQ5OWYwY2QwOWFiODg0YjRjNzkyODU3YjkyNzRmN2RkOGUxM2NhNjUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImNlMTdkMjNjNjU5MzRkZWUxYjI1ZTVlYWQ3YTc2MjMwYTBmZjQxYzI3NThjYTNkMWVjYTc3MjZhMWY0NjdhZmYifQ"
+        },
+        {
+          "resource": "repo://lib/view_controls.lua#L46-L51",
+          "version": "repo-lines-v1:sha256:70c8b2d1a33d0305f1cc7dc1c1abdb307cd4ef37d66cb1d4291317d48adaeb4c:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNzU0MDg2MGJiMDgxYzliNTFiODBmYjg3ODMxOTgyMzQ4NjI4NzI1NWNmYjM0YWY0OGM4ZWJkYjg0NGU4ODkxMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiN2I2ZjRjNGMwZGM3NDEyODFkN2E1NGIzMjUwMDVlYWJmYWExYmM0NGU0OGI5MDcxYWFkNWUwZDNkZjkxZDhhMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOGIyMGM0MDVhNjE4YTlhNjM1MDllZTA5MmZmODNhNDUwNGJmYTE0MDg1MzVkZDgxMThiNmRjMzg1ZTdlMzZjNCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMTk5OWIyMmQ0YTFmMmZhZTczOGZmZTViNzVjYjZlMjZkZGMwZjY5YjQ4YjZkZWQ3ZTQ4OGM4ODcxYjNjZTVjYyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_add2c1c1fd294113a7d8f407688a4e3f",
+      "statement": "Live authorization, physical QR scanning and reader handoff are tracked apart from mock and simulator checks, and Studio source acceptance is checked after the last change.",
+      "evidence": [
+        {
+          "resource": "repo://AGENTS.md#L28-L30",
+          "version": "repo-lines-v1:sha256:c9356b45cf67ad28756842e9d8970d7f64aae57aad2e45f82242bdb493b81391:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiY2E1NDJiMTc0NDc4ZGRkNjk2YzAwZmE1MWQwMzBiODY0N2NmZTZjZWFhMGVhMzU4MDA4ODY1YTIyZDBiOWY5OCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZGI0ODlkNmU0ODQ4ODVlYzBiMmZjY2UyYTU1MDgwODFmYWU2ZTY2MDBjZmIzNGExZmZlYWYzMzkwZThiNmQ0YSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODJjOTFkNDM5OWFmYzExNjlhYWExMWVjMTZjNmNmNjk2ZGQzN2U2ZjBjOWFlYTdlM2JmNmZkN2YxZjdiMjA1OCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZWIxYmM1YmM0YTIzN2Y1NzhlNmFmNGE0MTVkMDY0N2Y5OTEwYjAzYjM2NGUxZTI3YzFmMWRiYWE3NDNkMDNiYSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_6ba42f920f5c4f85a79929b0ba7de733",
+      "statement": "The standalone fixture suite checks offline startup, scans before Drive requests, applies multipage catalog results and preserves an existing catalog when a fetch fails or is halted.",
+      "evidence": [
+        {
+          "resource": "repo://.tests/request_deadlines.lua#L578-L647",
+          "version": "repo-lines-v1:sha256:98852739da2d83c28245d4ebcf38ea086f8d4dba7690813b3464fd278b03c872:eyJzZWxlY3RlZExpbmVDb3VudCI6NzAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjNkYjc0YTFmNzJlMTA3YmI4NzhmNTAxYmQ0ZGRjMGI2N2NhNTRjM2ZiYzJiMDA0NTg4NzZhNmM2N2YzNjI0Y2EiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhlYjViNzIyNjAyOTczZGNjMTE1YzEzODljZmU3OWM5MGQzMzNhMzU3ZjVlOWVhOTJlZDI2MzFlY2VjOWFjZTkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjZlZDVjMTg5MzFlMTIxMzlmZWE2YzNjYmY4ZmVkMGYxZGZkYmUxMDEwYjMxYTdhMjdlOTY5YjE0ODNkYTUwNGIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImE3YTA0MmQ3ZDI2MDI4M2VlYjRlYzFjMzUzZmU2NDQxNDU0ODNkMzY3YmRhNjIzZWVlNzYyZmJlMWEwYzQ4MWQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_cc6a19e538724af88db1b3ea32edde3a",
+      "statement": "The fixture suite exercises the host's 60-second timeout and accepts a 55-second transfer with the single-download success notice in both locales.",
+      "evidence": [
+        {
+          "resource": "repo://.tests/request_deadlines.lua#L416-L439",
+          "version": "repo-lines-v1:sha256:7e5f1a5d949def48e2755cdd64f5265dad3c7bd159b2a8ea55f2e7c77ba60aa8:eyJzZWxlY3RlZExpbmVDb3VudCI6MjQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA3OGE5YjUyMGUyYTU4ZTQzN2FiNThmODk5YmQxMjFlZjA3YTBhZDU0MWYwYmY5Yzc1NGQ0MWRlMmU3MDM0YTAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ0ODJiNTdjZDk4MzliYTljYjUzZWFiZmQzOTRiYTg5YjU3ZGI1NzhkNTRhM2ZjOTU3ZjdmZjlkZTU4ODg1NGIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ3MDM5MTg2ZjVlOGM4OTUzOTEwNzk2Zjg4MmVkNjEyNjgxNWM5ODc1OWFlYjA3OThiYzIzODZmOGI2Mjc1NmYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImEwMDRhNjg4NDYwNjMyZjg3MDJkMGY0OTgyNWEwYWZhYTVlZWYyZDM4YWNkZTFkM2JkOGMyOTRhN2ExOTY1YjgifQ"
+        },
+        {
+          "resource": "repo://.tests/request_deadlines.lua#L747-L762",
+          "version": "repo-lines-v1:sha256:7684a277e7515d81825b845b201b17c133ff08fd96370f00cd27bd748c142e00:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg3YWU4MTUyZDc0ZTBiMTJkZDQ3ZDBjODA1ZDFjNWYwOWU1Mjc5N2RmMmI1NzQ0YjVmZTRjNTQyNDc3NzMwOWIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY0MTllZDA0ZmE1NWZmNzliOTQxMGJiNjM3ZGQ4NjMyY2M3ZTk0Zjk1ZjViNDhjMGZiNTMyN2E3NDFhMDhlMWYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijk3OTk4MGM2MjE3NDVmZDlkNWIxMTQ2NmRkYWE5ZTUxODAwMmExN2JlNzVkMDc4MTlmZmExOGEwNjNmZWEzZTEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImIyZDBmNWU3Yzc5MzQ1ODU5OWFmNzViNzJhY2E2MzkzMTYxYmUxMDQzYzk0OWIwMzI0ZDViOTkyNTI5OGVhZWIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_65e640f1f09740da8fbd9e3350af7d99",
+      "statement": "The fixture suite verifies saved-row fills with and without pattern support, reader handoff on activation, the deletion-only menu, and update confirmation after a catalog refresh.",
+      "evidence": [
+        {
+          "resource": "repo://.tests/request_deadlines.lua#L649-L751",
+          "version": "repo-lines-v1:sha256:e5fdf230e15f41d27d2c695c1ede3546219d6a302471be5e6298b2ebbaa968ca:eyJzZWxlY3RlZExpbmVDb3VudCI6MTAzLCJmaXJzdFNlbGVjdGVkTGluZUhhc2giOiIzOTJhNTk5ZTU5ZTBjODRlYWVlN2JjMjNiNWVkZGQyMmQzNDVmYjc0NDg1ZjhiYWJjYzZiMjM4ODBmODBhOGM0IiwibGFzdFNlbGVjdGVkTGluZUhhc2giOiI2Y2EyZTY0N2I1NjJkNGVmZjNkNjgzYzhkYjgxNDZlNDEwYzBkMTEyY2QzNWJiODFmNGIyYjljMTk0NDkxOTMyIiwicHJlY2VkaW5nQ29udGV4dExpbmVDb3VudCI6MywicHJlY2VkaW5nQ29udGV4dEhhc2giOiI5Nzk5ODBjNjIxNzQ1ZmQ5ZDViMTE0NjZkZGFhOWU1MTgwMDJhMTdiZTc1ZDA3ODE5ZmZhMThhMDYzZmVhM2UxIiwiZm9sbG93aW5nQ29udGV4dExpbmVDb3VudCI6MywiZm9sbG93aW5nQ29udGV4dEhhc2giOiJlYzlmNmVlM2RmM2Y0ZWQ2ZTk3MTA4YTZhMTg2ZTdlZDE2MWYwZGZjNTMwNGJiMzg0NWI4NjFkODBjMDQ2YTBjIn0"
+        }
+      ]
+    },
+    {
+      "id": "claim_2f3202bca1214b4b991370db0974a5fb",
+      "statement": "The testing workflow runs the standalone browser simulator after local regression checks and before official Studio validation and final synchronization.",
+      "evidence": [
+        {
+          "resource": "repo://AGENTS.md#L23-L30",
+          "version": "repo-lines-v1:sha256:fab25671e5d58d1088efe780338c928c5278311659c1834a87f3d1e1d4fdb7cb:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTVlODZmNjg3ZWExZWEwNGJhOTZjYzg3OWYyZmY5MjkyODA0NTg1ZWZhNTg2ZTc2MDc4NjA3ODg1ZWM5MzAyOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZGI0ODlkNmU0ODQ4ODVlYzBiMmZjY2UyYTU1MDgwODFmYWU2ZTY2MDBjZmIzNGExZmZlYWYzMzkwZThiNmQ0YSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNTE2MDgyNzU3YzhkZjAyODRkNjRmMzJjNDAxZDMwODlmMmEzZDg3MjkxMzlkMzJiMTNhOTM4ZDllMjA4ZjRjNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZWIxYmM1YmM0YTIzN2Y1NzhlNmFmNGE0MTVkMDY0N2Y5OTEwYjAzYjM2NGUxZTI3YzFmMWRiYWE3NDNkMDNiYSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_3215b5e651244df898188f37fc784e8f",
+      "statement": "The standalone X4 HTML executes an embedded Lua snapshot in WebAssembly and uses a mock host for the device and service boundaries, so the embedded app sources must be refreshed to test checkout changes.",
+      "evidence": [
+        {
+          "resource": "repo://AGENTS.md#L27-L27",
+          "version": "repo-lines-v1:sha256:9d6d577a6fbbbec0efbccbf7b3db0ef1b3ac734f5914b2c3ac065127c36fde25:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOWQ2ZDU3N2E2ZmJiYmVjMGVmYmNjYmY3YjNkYjBlZjFiM2FjNzM0ZjU5MTRiMmMzYWMwNjUxMjdjMzZmZGUyNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOWQ2ZDU3N2E2ZmJiYmVjMGVmYmNjYmY3YjNkYjBlZjFiM2FjNzM0ZjU5MTRiMmMzYWMwNjUxMjdjMzZmZGUyNSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDgyMjI5NzBhNWU5MjZjMGJlNTIxNDNmYmIzZWQ3YmY1OTJkYmEwNGI2MDIxNjViYTdjZGQwOGU0NGU3NjdmOSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYzkzNTZiNDVjZjY3YWQyODc1Njg0MmU5ZDg5NzBkN2Y2NGFhZTU3YWFkMmU0NWY4MjI0MmJkYjQ5M2I4MTM5MSJ9"
+        },
+        {
+          "resource": "repo://x4-drive-simulator.html#L2005-L2027",
+          "version": "repo-lines-v1:sha256:ae9ce2425ef242164a59c48a58b4296833884161da9093e9c693db69460ccd96:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA5MzZlNTAyZmQ1OTg2OTNhYWE3OTI4NTgyZGFhZDZjNGEwODM5NDdkNmNmNGYwZGRkYzIyZjFjYjNkMzlkNWEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFkOWUxMjU0NjQyNTU3NmQzZGVhZThjOWI5ZGJmMTI4ZDVkNmRkYWY1ZDdmZTg1NzkzNDkyN2RlZmZhM2I5ZGQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjRkZDNmOWM3ZjgzZmI3YTBjYjBkZTkyYjM3MzdmNDMzZDMzMjhiMWE5MjhhNTdjN2U3ZDY4Y2Y1NDNjZmIxNzQiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImNkNDI5ODFkYTRlNmFlZTdmMTdhOTk1YTQzM2JiZDM0ZGYzNWI4ZmNhOTc3NGY3NmU0YTBjMGU2MDZiNzIwZjkifQ"
+        },
+        {
+          "resource": "repo://x4-drive-simulator.html#L2177-L2197",
+          "version": "repo-lines-v1:sha256:c266949a4274c7303a61e162b84578347165018eeaf60b47a70dbb383e776a30:eyJzZWxlY3RlZExpbmVDb3VudCI6MjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE5NDFkOTE1MDRkYjQzNTYyNTQ4MzU5YzI2YzZkYmRlNTQ1YTJkYTdhNDhiNjU3ZWFiOWIzMjMwNDY2MTc0YmEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhhNDVjMzEzMTlkMDhkMGI1YzYyZTUyNDg1ZjRkM2E2ZDE5MmNhYWIxNDFlYmI2YWZmZTg4NWM5ZWJmMGUyNDMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImFiYmE1Mzg1NGRiOWZkYTU5NzJmM2YxNWZkN2ZlNmUwOTZkNmYxMWU3ZWQ1ZjI0NTE1MjNkN2YwNzU3NTEwNzUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImY0MzA2NTkwMDEwMDFiNmRlNGQ1ZDAxMDA2ZDE1OTlhZjMwNTZjZGQyNmZhNTgzMjI0ZDRhNDk1ZTQ2YWU4NTcifQ"
+        },
+        {
+          "resource": "repo://x4-drive-simulator.html#L2321-L2329",
+          "version": "repo-lines-v1:sha256:58ef4db1b5fcf556cae41888bc47196342125a6ff5364ff02ae16559f79fbe35:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZDViZDFhZjUxMzc5NjUwMTFjZTNlNGViNTIxZTBjZTg4YTUzMDIxYzQyZGU4YzQyNTk5NTM2YWI3ZjhlMjRiZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjhjZGYwN2U3ODEyM2Y4ZDE4ZjFjYWE0ZDMzMTEzODJiYTM4OGYyNzYxZWRiODAyNjgxYTg2NjU4MzNiZjY4OCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMWFiMzg5MWFiN2Y5MzBiZjY1ZDk4MjU1NjA0NWE2ZGU2MGVjNDBiZGY4ZTY4ZWU2MzkzNmJjYTZmYmMyOTA4NiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMTUyY2QyNTQ1OWE0NjExZDlhZjAwNzkzNzUyY2YwZGNjZjI1MGQzNjA2Y2E5NDAwNjExZGYwZTUxNjVhMDJlZiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_1d1464dc5b2244088c3b37a43776ac38",
+      "statement": "The browser preflight exposes model-specific input, both app locales, an activity log, and synthetic scenarios for offline startup, authorization, transfers and storage recovery.",
+      "evidence": [
+        {
+          "resource": "repo://x4-drive-simulator.html#L115-L168",
+          "version": "repo-lines-v1:sha256:006c33ed9f8336e0768878568be7d4c21507084f1449e9f449bf45e0c4e1d37f:eyJzZWxlY3RlZExpbmVDb3VudCI6NTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjhiZjgxZDE2Y2RhYTRhNzFlZmE4M2VlZGM3MjEwZmUwMGUwNTZkOGIyNTZjMWFkNjViZTI3ZjcyOGIxNzZlOTQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA4NGU4NTZmMmMyNzlkYThkYmY0MTY1NWQwZDJhOGZkOTFiOTM1YWUxMTAyNGQyNjNmYzNjNjg1OGFjZWQ0ZTUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijk2NzFiMzA0M2I3NzMwNzI5MzEyMzU1MGQ0Nzg1ZjE0ZjIwZDFkNTEwNzc3MWEyMjViNTgyNTFjZTk2OWNmYzciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImMyZmNiZDNjMWFiMmQ2OGI5ZWYyZjczMGU1M2UyM2MwNTM5NjlkZjRkNDcxZGRhNDI5NzNmZjcyOTM0ZDQ0ODEifQ"
+        },
+        {
+          "resource": "repo://x4-drive-simulator.html#L2148-L2168",
+          "version": "repo-lines-v1:sha256:46b9fb5575e42a93fd1c32f423f66364d2b1b272f2224f9d3ff0e3c79b76b77a:eyJzZWxlY3RlZExpbmVDb3VudCI6MjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdkZWM0MmQ5NWE5MjI5ODhlYzJjZDUyNTViNTFkZjQxMTRiOWNhYmVjZmU0Yjc5NDRmMDkyZGNlYThiY2NmZDgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjI3ZTU3ODhkNWQ5ZDczZDI0YTgxZGJjMGE1YTc0YmZhODJjOWMzYjNhZjk5ZTUyYWY3OTZlOTBiNDY4YThhM2QiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijk2MjFiYjNmNjQ3NzNkMmRiNTZkNzY3MGNjNGY3MWY1ZDBkZGZkMjM0YjY1OTliNzg0MjAyNjZmNWRmNDBmOWIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjcwOTFjYTk4OTc5NzM2MmRmMjcwOWNhZTUzM2M3NWQ4N2ZiODUxOTg5NjMwNGJhZTlmZjE0YmZhMTM2ZmQ1NmMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_6b9a64bf40c5437faaf296df860f7a64",
+      "statement": "Changing browser simulator models keeps separate mock device sessions. Relaunch preserves mock files and resetting the scenario restores the fixture.",
+      "evidence": [
+        {
+          "resource": "repo://x4-drive-simulator.html#L157-L175",
+          "version": "repo-lines-v1:sha256:7f905dd52d004be538b68bc35c4084b0e8947ad29e997d0e947d23266aa8db1d:eyJzZWxlY3RlZExpbmVDb3VudCI6MTksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImFiMTdmMjRjYmRlNzA1YzE5Yzg5NTM0MzZlYWU1OWY2MGNjNzk1YjRiODRkNGI5YjBlZDAyMTQ4OGZhYzdhM2MiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNhOTU0NWIwY2UwNWMyZDk3NTg0OTcxMTUzNTI1YjMwNzJmMzY0YjgwZDQ4NjdlOTljOGE0NTllNzI1MTBhYTQiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImVjYjI1ZTQ0YmJlZThlNzk3NDlhYTIxNzdkMzJhYjg5NmM2OTg4MjkxNTQ4MDcwNDU1M2NlZTBjM2VhMzRmNjIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFjZDFiNzgyNDZjMjYxNzMwM2Y2NzYzNzI3OGEzMjExZGIyZmQ5YzJmZmY1YjkyMDMxZTU5Yzg4YWYyODc2NTMifQ"
+        },
+        {
+          "resource": "repo://x4-drive-simulator.html#L2275-L2304",
+          "version": "repo-lines-v1:sha256:2f73c9390df3c116ede6d6959a8b89c72c65cb4ffee8c611eb689dd6df75d6be:eyJzZWxlY3RlZExpbmVDb3VudCI6MzAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA4ODBlMzMwNWFjYTlmZTQ1MDg2ODM2MmQwZGM3OGM3MTRkZWMxN2UzMGUxZmE5ZDhkYTNhNDJiNDZmNTY1YjYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJjNzQ2ZWEyODM0MTgzOTIzYjViNGIxY2EwOThmMmM0MWE1NWMyY2NkNGVkZWRiZjMyZWM1OTQ1MWUxYWE5NzgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJlZWVmZGQ1MTEzZDk5MDU2ZjFlMTlkZTFiN2Q1YmVkZTZlMGEzMDFmOWU4ZjdiZTRlYWQzZjhmOGRhODY2YzgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjFiM2Q1MTkxYjk5YTMzMzJmNjlmMTAxZDU1ZTFhMTBjYTU5ODJmNTI2NTdhYjkxZmI2YWJhYjA0ZjA4NWUzZTUifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-09T05:25:15.566Z"
+  }
+}

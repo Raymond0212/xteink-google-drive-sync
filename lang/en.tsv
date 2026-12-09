@@ -1,0 +1,181 @@
+# App
+app.name	Google Drive Sync
+
+# Authorization screen
+auth.code_entry	Paste the code in XTApp Store and reinstall the app.
+auth.connecting	Connecting to Google Drive…
+auth.qr_authorize	Scan to authorize. Copy the code from Step 2.
+auth.qr_credentials	Scan the code, enter OAuth credentials, then authorize.
+auth.qr_failed	Could not create a QR code. Check XTApp Store configuration.
+auth.qr_private	This QR code contains your client secret. Keep it private.
+auth.retry	Retry connection
+auth.title	Connect Google Drive
+
+# Common
+common.back	Back
+common.cancel	Cancel
+common.confirm	Confirm
+common.file	File
+common.folder	Folder
+common.ok	OK
+
+# Keep button labels short. Name placeholders are user filenames. {limit} is the local cap.
+confirm.capacity.one	Up to {limit} files can be synced locally. Delete the oldest synced file to continue?\n{name}
+confirm.capacity.other	Up to {limit} files can be synced locally. Delete the {n} oldest synced files to continue?\nOldest: {name}
+confirm.capacity_title	Local file limit reached
+confirm.delete	Delete local file
+confirm.delete_body	{name}\nThe file in Google Drive will be kept.
+confirm.delete_title	Delete local file?
+confirm.download_file	Download
+confirm.download_title	Download this file?
+confirm.evict	Delete and continue
+confirm.file_menu	File actions
+confirm.rename_body	Old name: {old_name}\nNew name: {new_name}\nAny content updates in Drive will also be applied.
+confirm.rename_title	Apply the Drive rename?
+confirm.replace_body	{name}\nThis replaces the local copy.
+confirm.replace_title	Sync the Drive update?
+confirm.sync_body	Download missing files and apply Drive renames and content updates.
+confirm.update_file	Sync file
+confirm.sync_title	Sync all files?
+confirm.start_sync	Start sync
+
+# Errors shown on the authorization and result screens. {limit} is a count, {status} is an HTTP code.
+error.ambiguous_directory	Multiple folders have the same name. Use an unambiguous Drive path.
+error.file_changed	The device file changed during the operation.
+error.generic	The operation did not finish. Try again.
+error.http_403	Google Drive denied access. Check the read-only scope and file permissions.
+error.http_404	The item was not found in Google Drive.
+error.http_429	Too many requests. Try again later.
+error.http_status	Google returned HTTP {status}.
+error.invalid_location	This folder cannot be used.
+error.invalid_manifest	The sync manifest could not be read.
+error.invalid_oauth_response	Google returned no usable token.
+error.invalid_response	Google Drive returned unreadable data.
+error.io_error	A network or storage card operation failed.
+error.limit_exceeded	A file, storage, or manifest limit was reached.
+error.local_capacity	Up to {limit} files can be synced locally.
+error.missing_config	Set the client ID and a Drive folder path such as /Books.
+error.missing_directory	The configured Drive folder was not found.
+error.no_network	Connect to Wi-Fi and try again.
+error.not_folder	The configured location could not be read as a Drive folder.
+error.oauth_client	Use the client ID and secret from the same web OAuth client in XTApp Store.
+error.oauth_code_invalid	The code expired or was already used. Scan the QR code for a new one.
+error.oauth_legacy	Connected, but the old authorization record could not be removed.
+error.oauth_no_refresh	Google returned no refresh token. Scan the QR code to authorize again.
+error.oauth_pkce	This code requires the original PKCE verifier. Scan the device QR code to authorize again.
+error.oauth_redirect	Google rejected the redirect URI. Check the OAuth Playground URI for this client.
+error.oauth_save_unavailable	App storage is unavailable. Check the device and try again.
+error.oauth_secret	Enter the web OAuth client's CLIENT_SECRET in XTApp Store.
+error.oauth_storage	Connected, but the updated token could not be saved.
+error.reauthorize	Google authorization expired. Authorize again.
+error.recovery_conflict	The local file changed. The recovery copy was kept.
+error.recovery_needed	The previous write did not finish. The recovery copy was kept.
+error.timeout	The connection timed out. Try again.
+error.too_many_files	The folder contains more than {limit} direct items.
+error.unsupported_format	The device cannot open this file format.
+error.unsupported_location	This firmware cannot access shared folders.
+error.busy	Another local operation is in progress.
+error.download_size	The download size did not match Drive. The original file was kept.
+
+# File list. Dates are formatted by system preference. {modified} is UTC, {downloaded} is local.
+files.dates	Saved {downloaded} · Drive {modified} UTC
+files.dates_unknown	Saved {downloaded} · Drive date unknown
+files.empty	No items
+files.modified	Drive {modified} UTC
+files.modified_unknown	Drive date unknown
+files.folder_notice	This app syncs files directly inside the configured Drive folder.
+files.my_drive	My Drive
+files.name_conflict	Move the other local file with this name first.
+files.settings_tab	Settings
+files.unavailable_notice	This file is unavailable for download.
+files.tab	Files
+files.no_catalog	No saved Drive list.
+
+# The full device folder path replaces {path}.
+picker.choose	Use this folder
+picker.current	SD card: {path}
+picker.default	Use default location
+picker.parent	Parent folder
+picker.save_to	Save to {path}
+picker.title	Choose an SD card folder
+
+
+# In summaries, {n} is the number of files or folders in that category.
+result.cancelled	Sync halted
+result.conflicts.one	{n} conflicting local file kept
+result.conflicts.other	{n} conflicting local files kept
+result.deleted	Local file deleted.
+result.downloaded	Download complete
+result.failed	Operation incomplete
+result.missing.one	{n} file missing
+result.missing.other	{n} files missing
+result.rename_done	Rename complete
+result.renamed.one	{n} file renamed
+result.renamed.other	{n} files renamed
+result.synced	Sync complete
+result.unchanged.one	{n} file already up to date
+result.unchanged.other	{n} files already up to date
+result.unsupported.one	{n} file skipped
+result.unsupported.other	{n} files skipped
+result.updated.one	{n} file added or updated
+result.updated.other	{n} files added or updated
+result.conflict_summary	Sync finished with conflicts
+result.present.one	{n} file present
+result.present.other	{n} files present
+result.progress	{done} of {total} files completed.
+result.catalog_loaded	Drive list updated
+result.connected	Connected
+
+# Settings
+settings.location	Download location
+settings.location_saved	Download location saved.
+settings.sync_all	Sync all files
+settings.title	Sync settings
+settings.reauth	Re-Auth
+settings.review_capacity	Review storage
+settings.sync	Sync
+
+# Keep file status labels short. They share a row with the filename.
+status.changed	Updated in Drive
+status.conflict	Name conflict
+status.current	Downloaded
+status.missing	Not downloaded
+status.unavailable	Unavailable
+
+# File filters and visible actions
+files.filter_all	All
+files.filter_missing	Not downloaded
+files.filter_saved	Downloaded
+files.empty_filter	No files in this view.
+files.actions_choose	Choose a downloaded file
+files.too_large	This file exceeds the device's 8 MiB download limit.
+
+# Input hints
+hint.files.keys	↑↓ Move · OK Open/download · Back Exit
+hint.files.touch	Tap to open or download · Hold for file actions
+hint.file_actions.keys	↑↓ Move · OK File actions · Back Return
+hint.file_actions.touch	Tap a downloaded file for actions
+hint.settings.keys	↑↓ Move · OK Select · Back Files
+hint.settings.touch	Tap a setting to change it
+hint.picker.keys	↑↓ Move · OK Select · Back Parent folder
+hint.picker.touch	Tap a folder to open it, then choose a location
+hint.auth.keys	↑↓ Move · OK Select · Back Return
+hint.auth.touch	Tap an action to continue or go back
+
+# Recovery and settings
+common.close	Close
+common.retry	Retry
+common.never	Never
+common.go_settings	Go to Settings
+error.oauth_code_required	No authorization code yet. Enter it in XTApp Studio and reinstall the app.
+error.invalid_drive_path	Set an absolute Drive folder path in XTApp Studio, such as /Books, then reinstall.
+settings.last_check	Last Drive check: {date}
+settings.used_files	Local files used: {count}/{limit}
+settings.disconnect	Disconnect
+settings.clear_cache	Clear cache
+confirm.disconnect_title	Disconnect Google Drive?
+confirm.disconnect_body	This removes the saved authorization from this device. Downloaded files stay on the card.
+confirm.clear_cache_title	Clear local cache?
+confirm.clear_cache_body	This clears the saved Drive list and temporary reader copy. Downloaded files stay on the card.
+result.disconnected	Google Drive disconnected
+result.cache_cleared	Local cache cleared

@@ -1,0 +1,54 @@
+{
+  "configurationFields": [
+    {
+      "help": "Enter the Client ID of the Web application OAuth client you created in Google Cloud Console. Use the same client in OAuth 2.0 Playground.",
+      "required": true,
+      "label": "Google OAuth Client ID",
+      "key": "CLIENT_ID",
+      "type": "text"
+    },
+    {
+      "help": "Enter an absolute path such as /Books. Enter / for the root of My Drive.",
+      "required": true,
+      "label": "Google Drive Folder",
+      "key": "DRIVE_PATH",
+      "type": "text"
+    },
+    {
+      "help": "Enter the Client Secret from the same Web application OAuth client. The XTApp uses it to prefill your private QR code, exchange the authorization code, and refresh access.",
+      "required": false,
+      "label": "Google OAuth Client Secret",
+      "key": "CLIENT_SECRET",
+      "type": "secret"
+    },
+    {
+      "help": "Leave this blank for the first install to show the QR code. Copy the Authorization code from Step 2 of OAuth 2.0 Playground, paste it here, and install again on the same device. A device that has already saved its tokens can reuse them.",
+      "required": false,
+      "label": "Google OAuth Authorization Code",
+      "key": "AUTHORIZATION_CODE",
+      "type": "secret"
+    }
+  ],
+  "configurationInjections": [
+    {
+      "file": "index.lua",
+      "key": "CLIENT_ID",
+      "marker": "__APP_CONFIG_CLIENT_ID__"
+    },
+    {
+      "file": "index.lua",
+      "key": "DRIVE_PATH",
+      "marker": "__APP_CONFIG_DRIVE_PATH__"
+    },
+    {
+      "file": "index.lua",
+      "key": "CLIENT_SECRET",
+      "marker": "__APP_CONFIG_CLIENT_SECRET__"
+    },
+    {
+      "file": "index.lua",
+      "key": "AUTHORIZATION_CODE",
+      "marker": "__APP_CONFIG_AUTHORIZATION_CODE__"
+    }
+  ]
+}

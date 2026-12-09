@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "pages": {
+    "/openwiki/architecture/offline-library.md": {
+      "pageVersion": "sha256:5171a7a4ef24f004c371a97ba78dc235d9a8254fb99242466788a595ee2730c0",
+      "completedBy": "codex",
+      "completedRunId": "1bd8e583-7226-47b1-9838-4ec5f1ed88f6",
+      "gitHead": "fa12ac2852aedb90eb4ff56d27aae9e14730cb54",
+      "sourceFingerprint": "sha256:03c6ee6d6396bcc0919a4efd09be706dfe81274e1168e70e3214e4c786632502"
+    },
+    "/openwiki/integrations/google-drive-authorization.md": {
+      "gitHead": "c2afbaa0543991a15e7ea7905ee1591c42806f40",
+      "sourceFingerprint": "sha256:0c9b1f7e05505583d380ad12165900b19f090a6bc12126e14cfd06469e4d3e2d",
+      "pageVersion": "sha256:874cf19d4f29e2391f2796654e0b35a2ec7e74b0dd528365815b54ee85079e86",
+      "completedBy": "codex",
+      "completedRunId": "32a7c177-f072-48b6-81ed-b90f06918ac1"
+    },
+    "/openwiki/interactions/files-and-reader.md": {
+      "pageVersion": "sha256:4019a2ed73feceac3fd217168a72965ddc6db93e931b926d2245fab6823111d9",
+      "completedBy": "codex",
+      "completedRunId": "1bd8e583-7226-47b1-9838-4ec5f1ed88f6",
+      "gitHead": "fa12ac2852aedb90eb4ff56d27aae9e14730cb54",
+      "sourceFingerprint": "sha256:03c6ee6d6396bcc0919a4efd09be706dfe81274e1168e70e3214e4c786632502"
+    },
+    "/openwiki/interactions/settings-and-storage.md": {
+      "gitHead": "c2afbaa0543991a15e7ea7905ee1591c42806f40",
+      "sourceFingerprint": "sha256:9a2a5cf102de3c6a35b98092c74252d171bf4458553990f62a27fce7463c5b90",
+      "pageVersion": "sha256:467543a0a7faf2a89996c5dd6c56de53524b889ac79486f8127d4304c29a0f04",
+      "completedBy": "codex",
+      "completedRunId": "4d9b4325-f77c-49e2-bab8-4b60e37ae630"
+    },
+    "/openwiki/interactions/startup-and-authorization.md": {
+      "gitHead": "c2afbaa0543991a15e7ea7905ee1591c42806f40",
+      "sourceFingerprint": "sha256:9a2a5cf102de3c6a35b98092c74252d171bf4458553990f62a27fce7463c5b90",
+      "pageVersion": "sha256:0f7d526f46a246651969217e25f7d58207f02a20c47c29db854a7e21906777b6",
+      "completedBy": "codex",
+      "completedRunId": "4d9b4325-f77c-49e2-bab8-4b60e37ae630"
+    },
+    "/openwiki/interactions/sync-and-downloads.md": {
+      "gitHead": "c2afbaa0543991a15e7ea7905ee1591c42806f40",
+      "sourceFingerprint": "sha256:9a2a5cf102de3c6a35b98092c74252d171bf4458553990f62a27fce7463c5b90",
+      "pageVersion": "sha256:50e7a7d756c052d35ea560a84fb94a08ac6c373c16062ca59b7c98585b2d31c6",
+      "completedBy": "codex",
+      "completedRunId": "4d9b4325-f77c-49e2-bab8-4b60e37ae630"
+    },
+    "/openwiki/quickstart.md": {
+      "gitHead": "c2afbaa0543991a15e7ea7905ee1591c42806f40",
+      "sourceFingerprint": "sha256:9a2a5cf102de3c6a35b98092c74252d171bf4458553990f62a27fce7463c5b90",
+      "pageVersion": "sha256:ef3aa90763ddaa2cd8262596ba31b08da60b0a5dbd0aad19867a1472e03d1a6d",
+      "completedBy": "codex",
+      "completedRunId": "4d9b4325-f77c-49e2-bab8-4b60e37ae630"
+    },
+    "/openwiki/testing/studio-and-regressions.md": {
+      "gitHead": "fa12ac2852aedb90eb4ff56d27aae9e14730cb54",
+      "sourceFingerprint": "sha256:03c6ee6d6396bcc0919a4efd09be706dfe81274e1168e70e3214e4c786632502",
+      "pageVersion": "sha256:c0245605eb582a099e5a5a9a41684f2831e344852a460c0044cbb3805b2e83b6",
+      "completedBy": "codex",
+      "completedRunId": "fb72315c-8060-49a7-bbc2-7f6bcbfa9a3f"
+    },
+    "/openwiki/workflows/sync-and-recovery.md": {
+      "gitHead": "c2afbaa0543991a15e7ea7905ee1591c42806f40",
+      "sourceFingerprint": "sha256:0c9b1f7e05505583d380ad12165900b19f090a6bc12126e14cfd06469e4d3e2d",
+      "pageVersion": "sha256:4e874eb781f54418b526cd9e05e44f73c97895e5201d6aad351ffddba078e989",
+      "completedBy": "codex",
+      "completedRunId": "32a7c177-f072-48b6-81ed-b90f06918ac1"
+    }
+  }
+}
