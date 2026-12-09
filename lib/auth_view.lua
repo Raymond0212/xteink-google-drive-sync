@@ -5,12 +5,11 @@ function AuthView.new(fonts, S, controls)
   local view = {}
   local measured_label, button = controls.measured_label, controls.button
   local footer, button_group = controls.footer, controls.button_group
-  local connecting, qr, qr_has_credentials, auth_notice, can_retry, code_required
+  local connecting, qr, qr_has_credentials, auth_notice, can_retry
 
-  function view.show_qr(image, includes_credentials, notice, retry, needs_code)
+  function view.show_qr(image, includes_credentials, notice, retry)
     connecting, view.layout = false, nil
     qr, qr_has_credentials, auth_notice, can_retry = image, includes_credentials, notice, retry
-    code_required = needs_code
   end
 
   function view.show_connecting()
@@ -25,13 +24,18 @@ function AuthView.new(fonts, S, controls)
         content[#content + 1] = measured_label("oauth_status", t("auth.connecting"), fonts.small, width)
         footer(content, width, button("auth_back", t("common.back")))
       else
-        local instruction = qr and t(qr_has_credentials and "auth.qr_authorize" or "auth.qr_credentials") or t("auth.qr_failed")
-        local copy = { measured_label("phone", instruction, fonts.small, width) }
-        if qr and qr_has_credentials then
-          copy[#copy + 1] = measured_label("qr_private", t("auth.qr_private"), fonts.small, width)
-        end
-        if not code_required then
-          copy[#copy + 1] = measured_label("oauth_steps", t("auth.code_entry"), fonts.small, width)
+        local copy
+        if qr then
+          copy = {
+            measured_label("phone", t("auth.qr_authorize"), fonts.small, width),
+            measured_label("oauth_code", t("auth.qr_copy_code"), fonts.small, width),
+            measured_label("oauth_steps", t("auth.code_entry"), fonts.small, width),
+          }
+          if qr_has_credentials then
+            copy[#copy + 1] = measured_label("qr_private", t("auth.qr_private"), fonts.small, width)
+          end
+        else
+          copy = { measured_label("phone", t("auth.qr_failed"), fonts.small, width) }
         end
         if auth_notice then copy[#copy + 1] = measured_label("qr_notice", auth_notice, fonts.small, width) end
         local back_button = button("auth_back", t("common.back"))

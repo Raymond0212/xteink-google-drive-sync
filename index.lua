@@ -130,7 +130,8 @@ local function begin_auth(ctx, origin, action, err)
   local condition = auth:connection_error()
   if not err and condition == "oauth_code_required" then err = condition end
   local can_retry = not condition
-  auth_view.show_qr(qr, qr_has_credentials, err and error_text(err), can_retry, err == "oauth_code_required")
+  local notice = err and (not qr or err ~= "oauth_code_required") and error_text(err)
+  auth_view.show_qr(qr, qr_has_credentials, notice, can_retry)
   return go(ctx, "auth_qr", can_retry and "retry_connection" or "auth_back")
 end
 

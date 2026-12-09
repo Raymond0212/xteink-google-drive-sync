@@ -2,10 +2,10 @@
 app.name	云盘同步
 
 # Authorization screen
-auth.code_entry	在XTApp工具箱商店填入授权码，然后重新安装应用。
+auth.code_entry	3. 返回 XTApp 工具箱商店，再次选择「安装到设备」，将授权码粘贴到 Google OAuth Authorization Code 字段并完成安装。
 auth.connecting	正在连接 Google Drive…
-auth.qr_authorize	扫码授权，复制 Step 2 的授权码。
-auth.qr_credentials	扫码后填入 OAuth 凭据，再授权。
+auth.qr_authorize	1. 用手机扫码打开 Google OAuth 2.0 Playground，点击 Authorize APIs（授权）。
+auth.qr_copy_code	2. 在 Step 2 复制 Authorization code（授权码）。跳过交换令牌按钮。
 auth.qr_failed	无法生成二维码，请检查 Studio 配置。
 auth.qr_private	二维码含 Client Secret，请勿分享。
 auth.retry	重试连接

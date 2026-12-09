@@ -2,10 +2,10 @@
 app.name	Google Drive Sync
 
 # Authorization screen
-auth.code_entry	Paste the code in XTApp Store and reinstall the app.
+auth.code_entry	3. In XTApp Store, paste into Google OAuth Authorization Code and reinstall.
 auth.connecting	Connecting to Google Drive…
-auth.qr_authorize	Scan to authorize. Copy the code from Step 2.
-auth.qr_credentials	Scan the code, enter OAuth credentials, then authorize.
+auth.qr_authorize	1. Scan to open Google OAuth 2.0 Playground. Click Authorize APIs.
+auth.qr_copy_code	2. Copy Authorization code from Step 2. Skip the exchange button.
 auth.qr_failed	Could not create a QR code. Check XTApp Store configuration.
 auth.qr_private	This QR code contains your client secret. Keep it private.
 auth.retry	Retry connection

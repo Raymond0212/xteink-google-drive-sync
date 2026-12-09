@@ -4,6 +4,7 @@ Work from the directory containing `manifest.json` and `index.lua`. The project 
 
 ## Development standards
 
+- Before every commit, update [CHANGELOG.md](CHANGELOG.md) to summarize the changes in that commit. Stage the changelog with the related changes and verify that the staged diff includes the update before committing. Add pending changes under `Unreleased`. When releasing, move those entries into a dated section for the release version in `manifest.json`.
 - Keep changes focused and reuse the existing modules. `index.lua` handles navigation and input, `lib/auth_view.lua` renders authorization screens, and `lib/view_controls.lua` builds shared controls. `oauth.lua` handles authorization, and `drive.lua` and `catalog.lua` handle Drive requests and listing. `sync.lua`, `sync_files.lua`, `sync_recovery.lua`, and `manifest_store.lua` handle transfers, journaling, and recovery. Put new screens in their own `require` modules and keep Lua files within Studio's recommended 800 lines and 30 KB.
 - Keep Drive access read-only. Returning launches open the cached Google Drive catalog in **Files** without contacting Drive or refreshing OAuth. Page through the cached list using `ui:pager` and mark rows on the device. Use Drive for an explicit catalog refresh or transfer.
 - Keep one sync operation active. The header shows progress and a halt control during work and **Re-Auth** after an authentication failure. Show outcomes in pop-ups and allow at least 500 ms between files in a download queue.

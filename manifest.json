@@ -5,7 +5,7 @@
     "en": "Google Drive Sync",
     "zh": "云盘同步"
   },
-  "version": "0.2.11",
+  "version": "0.2.12",
   "api": "2.41",
   "entry": "index.lua",
   "description": "Browse and sync Google Drive files with read-only access. Keep up to 300 synced files on your device.",
