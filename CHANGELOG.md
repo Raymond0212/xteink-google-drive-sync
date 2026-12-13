@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+## 0.2.13 - 2026-12-13
+
+- Enabled Sync on the first frame when local storage is ready, avoiding a redundant idle redraw. Interrupted writes still finish before Sync becomes available.
+- Reduced startup font rendering work on X4 firmware by using built-in fonts for interface controls, notices, and authorization instructions.
+
 ## 0.2.12 - 2026-12-09
 
 - Clarified the Google OAuth QR instructions in English and Simplified Chinese. The screen now explains how to authorize access, copy the code from Step 2 without exchanging it for tokens, and reinstall with the code.

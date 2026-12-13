@@ -18,7 +18,7 @@ function AuthView.new(fonts, S, controls)
 
   function view.draw(children, width, height)
     if not view.layout or view.layout.width ~= width or view.layout.height ~= height then
-      local title = measured_label("auth_title", t("auth.title"), fonts.big, width, true)
+      local title = measured_label("auth_title", t("auth.title"), fonts.title, width, true)
       local content = { title }
       if connecting then
         content[#content + 1] = measured_label("oauth_status", t("auth.connecting"), fonts.small, width)

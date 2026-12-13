@@ -455,9 +455,10 @@ function on_load(ctx)
   tab_labels = { t("files.tab"), t("files.settings_tab") }
   ui = ctx.ui:create({ focus_style = "outline" })
   local cjk_sample = utf8.char(0x4E2D)
-  fonts = { big = ctx.fonts:size(40), title = ctx.fonts:size(30), body = ctx.fonts:size(24),
-    small = ctx.fonts:size(20), micro = ctx.fonts:size(15), file = ctx.fonts:size(24, cjk_sample),
-    folder = ctx.fonts:size(30, cjk_sample), path = ctx.fonts:size(20, cjk_sample) }
+  -- Keep cold TTF rasterization out of the startup controls and authorization copy.
+  local medium = ctx.fonts.medium
+  fonts = { title = ctx.fonts.large, body = medium, small = medium, path = medium,
+    micro = ctx.fonts:size(15), file = ctx.fonts:size(24, cjk_sample), folder = ctx.fonts:size(30, cjk_sample) }
   S.control = math.max(S.hit, fonts.body.line_height + 2 * S.sm)
   controls = Controls.new(fonts, S)
   auth_view = AuthView.new(fonts, S, controls)
@@ -477,7 +478,7 @@ function on_load(ctx)
   sync:refresh(ctx, location)
   local first = not ctx.state.drive_sync_visited and not auth.record and not sync.manifest.exists and not catalog.loaded
   ctx.state.drive_sync_visited = true
-  startup_pending, starting_storage = true, true
+  startup_pending, starting_storage = true, not sync:storage_ready(location)
   if not valid_drive_path then
     open_tab(ctx, "files")
     return failure(ctx, "invalid_drive_path", nil, "sync_catalog")
@@ -527,6 +528,7 @@ function on_draw(ctx, g)
   ui:end_frame()
   if startup_pending then
     startup_pending = nil
+    if not starting_storage then return end
     ctx:after(1, function(current)
       return sync:initialize(current, location, function(after, _, err)
         starting_storage = nil

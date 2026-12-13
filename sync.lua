@@ -282,11 +282,17 @@ function Sync:reconcile(ctx, path, all_paths, done)
   return scan(ctx)
 end
 
+function Sync:storage_ready(path)
+  local index = self.manifest.index
+  return not self.load_error and not self.pending and not (index and index.changed)
+    and self.present[path] ~= nil
+end
+
 function Sync:initialize(ctx, path, done)
   if self.load_error then return done(ctx, nil, self.load_error) end
   return self.manifest:finish(ctx, function(current, ok, finish_err)
     if not ok then return done(current, nil, finish_err) end
-    if not self.pending and self.present[path] then return done(current, true) end
+    if self:storage_ready(path) then return done(current, true) end
     return self:prepare(current, path, self.pending ~= nil, done)
   end)
 end

@@ -498,10 +498,11 @@ local function launch_app(f, locale, configure)
   function ui:column(_, layout) f.layout = layout end
   function ui:stack(_, layout) f.popup = layout end
   f.ctx.ui = { create = function() return ui end }
-  f.ctx.fonts = { size = function(_, n)
+  local function font(n)
     return { line_height = n + 2, measure = function(_, text) return utf8.len(text) * n // 2 end,
       layout = function() return {}, n + 2 end }
-  end }
+  end
+  f.ctx.fonts = { small = font(20), medium = font(24), large = font(30), size = function(_, n) return font(n) end }
   f.ctx.package = { image = function() return {} end }
   f.ctx.qr = { encode = function() return { width = 352, height = 352 } end }
   local g = { clear = function() end, size = function() return 480, f.screen_height or 800 end }
@@ -570,14 +571,22 @@ test("visible file actions select and delete a saved copy on a key device", func
   assert(not f.files[file_a.name] and #f.requests == 0)
 end)
 
-test("first launch without a code gives a reauthorization action", function()
-  local f = fixture()
-  f.ctx.state.drive_sync_visited = nil
-  local strings = launch_app(f, "zh", "saved")
-  assert(f:control("confirm_note").text == strings["error.oauth_code_required"])
-  assert(f:control("confirm_yes").text == strings["settings.reauth"])
-  f:activate("confirm_yes")
-  assert(f:control("auth_title") and not f:control("retry_connection") and #f.requests == 0)
+test("first launch shows reauthorization with built-in fonts for startup text", function()
+  for _, locale in ipairs({ "en", "zh" }) do
+    local f = fixture()
+    f.ctx.state.drive_sync_visited = nil
+    f.pointer = locale == "zh"
+    local strings = launch_app(f, locale, "saved")
+    assert(f:control("confirm_note").text == strings["error.oauth_code_required"])
+    assert(f:control("confirm_yes").text == strings["settings.reauth"])
+    assert(f:control("confirm_title").font == f.ctx.fonts.large, "startup title uses a TTF font")
+    assert(f:control("confirm_note").font == f.ctx.fonts.medium)
+    assert(f:control("confirm_yes").font == f.ctx.fonts.medium)
+    f:activate("confirm_yes")
+    assert(f:control("auth_title").font == f.ctx.fonts.large)
+    assert(f:control("oauth_code").font == f.ctx.fonts.medium)
+    assert(not f:control("retry_connection") and #f.requests == 0)
+  end
 end)
 
 test("an invalid configured Drive path is reported at launch", function()
@@ -695,6 +704,8 @@ test("returning launch stays offline and header Sync scans locally before fetchi
   saved_session(f, { file_a })
   local strings = launch_app(f, "en", "saved")
   assert(f:control("files").count == 1)
+  assert(f:control("sync_catalog").enabled, "Sync disabled on clean first frame")
+  assert(f:pending() == 0, "clean startup scheduled an idle redraw")
   f:advance(40)
   assert(#f.requests == 0 and f.polls == 0)
   local scans, list = 0, f.ctx.files.list
@@ -746,6 +757,18 @@ test("header Sync loads the first Drive list and preserves it on refresh error o
   f:advance(300)
   assert(f:control("confirm_title").text == strings["result.cancelled"] and f:control("files").count == 1)
   assert(#f.requests == 4 and f.storage["drive-catalog.json"] == saved)
+end)
+
+test("a failed startup scan keeps Sync disabled until the local retry finishes", function()
+  local f = fixture()
+  saved_session(f, { file_a })
+  local list = f.ctx.files.list
+  function f.ctx.files:list() return nil, "io_error" end
+  launch_app(f, "zh", "saved")
+  assert(f:control("sync_catalog").enabled == false)
+  f.ctx.files.list = list
+  f:advance(40)
+  assert(f:control("sync_catalog").enabled and #f.requests == 0)
 end)
 
 test("a failed local scan prevents Drive requests", function()
