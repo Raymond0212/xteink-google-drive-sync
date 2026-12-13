@@ -1,8 +1,8 @@
 # Google Drive Sync for Xteink
 
-[Google Drive Sync on the international XTApp Store](https://inkapp.xteink.com/1400-google-drive-sync)
+[Google Drive Sync on the international InkApp Store](https://inkapp.xteink.com/1400-google-drive-sync)
 
-Browse a Google Drive folder on your Xteink, download supported files, and open local copies in the reader. The XTApp uses **read-only** Google Drive access.
+Browse a Google Drive folder on your Xteink, download supported files, and open local copies in the reader. The InkApp uses **read-only** Google Drive access.
 
 - **Files** shows the cached Google Drive folder and marks the files saved on the device. Browse the list and read downloaded files offline.
 - Tap a current saved row to open the file. Tap an unsaved or updated row to confirm a download or sync. On key-only devices, choose **File actions** to select a downloaded file for deletion. On touch devices, hold a saved row to see the same menu. Use **Settings → Sync all files** for bulk transfers. Browse the list while the header shows progress. Press the pause icon to halt. Outcomes appear in a pop-up, and **Re-Auth** appears when sync needs a new sign-in.
@@ -12,7 +12,7 @@ Browse a Google Drive folder on your Xteink, download supported files, and open 
 
 Note that this app only sync flat files in the specified folder. It does not sync subfolders or their contents. The app does not upload files to Drive.
 
-You'll need an Xteink running **Licorice firmware** with XTApp API 2.41, a Wi-Fi connection, and a Google account with access to the Drive folder. English is the default. Devices set to Chinese display the Chinese interface.
+You'll need an Xteink running **Licorice firmware** with InkApp API 2.41, a Wi-Fi connection, and a Google account with access to the Drive folder. Currently it supports English and Chinese.
 
 ## 1. Create your Google Cloud project and OAuth client
 
@@ -25,10 +25,8 @@ You'll need an Xteink running **Licorice firmware** with XTApp API 2.41, a Wi-Fi
 
 ## 2. Install the app to display the QR code
 
-[Google Drive Sync on the international XTApp Store](https://inkapp.xteink.com/1400-google-drive-sync)
-
-1. Open the **Google Drive Sync** project in XTApp Studio. Existing projects may still be listed as **云盘同步**. Connect the Xteink to Wi-Fi. [XTApp Studio](https://inkapp.xteink.cn/studio)
-2. Choose **Install to Device** (安装到设备). In **Pre-install Configuration** (安装前配置), enter the following values.
+1. Open the **Google Drive Sync** project in InkApp Store. Connect the Xteink to Wi-Fi. [Google Drive Sync](https://inkapp.xteink.com/1400-google-drive-sync)
+2. Choose **Install to Device**. In **Pre-install Configuration**, enter the following values.
 
    | Setting                                                    | What to enter                                                           |
    | ---------------------------------------------------------- | ----------------------------------------------------------------------- |
@@ -43,13 +41,13 @@ You'll need an Xteink running **Licorice firmware** with XTApp API 2.41, a Wi-Fi
 
 1. Scan the device's QR code with your phone. It opens Google OAuth 2.0 Playground with your OAuth client and the Drive read-only scope prefilled. Keep the QR code private because it contains your client secret.
 2. In **Step 1**, choose **Authorize APIs**. Sign in with the Google account that has access to the Drive folder and approve the read-only access request.
-3. Back in Playground, copy the **Authorization code** from **Step 2**. Leave **Exchange authorization code for tokens** untouched so the XTApp can use the one-time code. **_DO NOT SHARE Authorization code WITH ANYONE_**
+3. Back in Playground, copy the **Authorization code** from **Step 2**. Leave **Exchange authorization code for tokens** untouched so the InkApp can use the one-time code. **_DO NOT SHARE Authorization code WITH ANYONE_**
 
 ## 4. Install again with the authorization code
 
-1. Return to XTApp Studio and choose **Install to Device** again for the same project and device.
+1. Return to InkApp Store and choose **Install to Device** again for the same project and device.
 2. In **Pre-install Configuration**, keep the same Client ID, Client Secret, and Drive folder. Paste the code into **Google OAuth Authorization Code**, then complete the second installation promptly.
-3. Open **Google Drive Sync** again on the Xteink. Choose **Sync** in the header, or **Retry connection** if the QR screen is open. The XTApp exchanges the code and saves your authorization on the device. Select a file to download, or choose **Settings → Sync all files**.
+3. Open **Google Drive Sync** again on the Xteink. Choose **Sync** in the header, or **Retry connection** if the QR screen is open. The InkApp exchanges the code and saves your authorization on the device. Select a file to download, or choose **Settings → Sync all files**.
 
 If a code expires or has already been used, repeat steps 3 and 4 with a fresh code. If Google reports `redirect_uri_mismatch`, check the exact redirect URI in step 1. Personal installation packages contain your credentials, so keep them private.
 
